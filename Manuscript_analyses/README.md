@@ -1,11 +1,8 @@
-### Down-sample and impute low-coverage data
-1. Make file of the necessary multiplier to achieve each test coverage level
-	* Rhesus: cov_x_rhesus
-	* Gelada: cov_x_gelada
+### Phase genotypes using BEAGLE
+1. beagle.sh
 
-2. Down-sample bams: subsample.sh
-
-3. Pileups of down-sampled bams: pileup.sh
+### Impute low-coverage data
+2. Pileups of bams: pileup.sh
 
 4. Impute: impute.sh
 	* For gelada, use leave-one-out reference files
