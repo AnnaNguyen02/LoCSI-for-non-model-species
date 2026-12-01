@@ -1,13 +1,3 @@
-## Imputation and analysis pipeline in Watowich et al. 2023
-
-### Filter reference panel
-1. Remove samples with high missingness, remove sites missing data in >10% of samples, phase (subset_filter_phase.sh)
-
-2. Remove invariant and multiallelic sites (filter_AF.sh)
-
-3. For the gelada samples only, make leave-one-out files: LOO_impute_ref.sh
-
-
 ### Down-sample and impute low-coverage data
 1. Make file of the necessary multiplier to achieve each test coverage level
 	* Rhesus: cov_x_rhesus
