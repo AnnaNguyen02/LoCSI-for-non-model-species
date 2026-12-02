@@ -1,1 +1,1 @@
-beagle nthreads=8 gt=/data/project/chiou_lab/genomes/ensembl/mmul10/Macaca_mulatta.Mmul_10.dna.toplevel.fa out=beagle_out ne=80000
+beagle nthreads=8 gt=/scratch/nguyenth/imputation/mmul.mmul10.bootstrap.combined.flt.step.vcf.gz out=beagle_out ne=350
